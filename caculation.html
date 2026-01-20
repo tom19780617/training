@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="00_test.css">
+</head>
+
+<body>
+    <div class="key">
+        <div class="memo">共答對 題</div>
+        <div class="choice plus" onmousedown="plusdown(this)">加法(+)</div>
+        <div class="choice minus" onmousedown="minusdown(this)">減法(-)</div>
+        <button class="topic" onclick="test()">出題</button>
+    </div>
+
+    <div class="key">
+        <div class="math topic1"></div>
+        <div class="symbol calculate"></div>
+        <div class="math topic2"></div>
+        <div class="symbol">=</div>
+        <div class="math answer"></div>
+        <button onclick="send()">送出</button>
+        <button onclick="clean()">清空</button>
+    </div>
+
+    <div class="key">
+        <audio src="答對了.m4a" id="correct"></audio>
+        <audio src="答錯了.m4a" id="error"></audio>
+        <div class="box" id="num1">1</div>
+        <div class="box" id="num2">2</div>
+        <div class="box" id="num3">3</div>
+        <div class="box" id="num4">4</div>
+        <div class="box" id="num5">5</div>
+        <div class="box" id="num6">6</div>
+        <div class="box" id="num7">7</div>
+        <div class="box" id="num8">8</div>
+        <div class="box" id="num9">9</div>
+        <div class="box" id="num0">0</div>
+    </div>
+
+
+    <script src="00_test.js"></script>
+
+</body>
+
+</html>
